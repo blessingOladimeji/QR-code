@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:'Outfit', sans-serif;
+    background-color: hsl(212, 45%, 89%);
+    display: Flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    font-weight: 400;
+}
+/* for the card container */
+.Qr-Card{
+    background-color: white;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 15px;
+}
+/* for the qr code */
+.code{
+    width: 100%;
+    border-radius: 10px;
+}
+/* for the heading */
+h2{
+    color: 121212;
+    font-size: 20px;
+    gap: 15px;
+    margin: 20px 0;
+}
+/* for the paragragh */
+p{
+    font-size: 15px;
+    color: 131212;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+/* for the attribution */
+.attribution{
+    font-size: 12px;
+    text-align: center;
+}
+.attribution a{
+    color:hsl(228, 45%, 44%);
+}
+/* for desktop screen */
+
+@media (min-width= 1400px) {
+    
+}
+/* for mobile screen */
+@media (max-width= 600px) {
+}
